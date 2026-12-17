@@ -12,12 +12,12 @@ keywords = [
 repository = "https://github.com/d3b-center/fw-d3b-get-tumor-intensity-values"
 
 [tool.poetry.dependencies]
-python = "^3.9"
+python = "^3.12"
 flywheel-gear-toolkit = "^0.6.22"
 flywheel-sdk = "^21.1"
 fw-core-client = "^1.0.2"
 nibabel = "3.2.2"
-numpy = "1.24.0"
+numpy = "1.26.4"
 
 [build-system]
 requires = ["poetry>=0.12"]
